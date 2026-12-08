@@ -38,7 +38,6 @@ CORRECTIONS = [
         "panels": [
             ("s41586-021-03705-x", "Extended_Data_Fig_4a"),
             ("s41586-021-03705-x", "Extended_Data_Fig_10d"),
-            ("s41586-021-03705-x", "Fig_3e"),
         ],
         "reason": (
             "The paper is a MERFISH atlas of the mouse motor cortex. This panel's data records "

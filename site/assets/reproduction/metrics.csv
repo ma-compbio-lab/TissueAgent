@@ -17,9 +17,6 @@ s41586-021-03705-x,Fig_1a,Fig. 1a,Spatially resolved cell atlas of the mouse pri
 s41586-021-03705-x,Fig_2a,Fig. 2a,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,tissueagent,1,0.6779,0.5,0.1713,1
 s41586-021-03705-x,Fig_2a,Fig. 2a,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,spatialagent,1,0.6552,0.5,0.1381,1
 s41586-021-03705-x,Fig_2a,Fig. 2a,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,biomni,1,0.7159,0.5,0.1543,1
-s41586-021-03705-x,Fig_3e,Fig. 3e,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,tissueagent,1,0.3083,0.5938,0.1984,1
-s41586-021-03705-x,Fig_3e,Fig. 3e,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,spatialagent,1,0.3796,0.5625,0.1678,1
-s41586-021-03705-x,Fig_3e,Fig. 3e,Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH,biomni,1,0.383,0.5312,0.2124,1
 s41551-024-01205-7,Extended_Data_Fig_10a,Extended Data Fig. 10a,Spatial multi-omics at subcellular resolution via high-throughput in situ pairwise sequencing,tissueagent,1,0.0704,0.8125,0.12,1
 s41551-024-01205-7,Extended_Data_Fig_10a,Extended Data Fig. 10a,Spatial multi-omics at subcellular resolution via high-throughput in situ pairwise sequencing,spatialagent,1,0.0073,0.5938,0.045,1
 s41551-024-01205-7,Extended_Data_Fig_10a,Extended Data Fig. 10a,Spatial multi-omics at subcellular resolution via high-throughput in situ pairwise sequencing,biomni,1,0.0178,0.5312,0.038,1
@@ -155,9 +152,6 @@ s41587-022-01273-7,Fig_5g,Fig. 5g,Spatially informed cell-type deconvolution for
 s41587-023-01697-9,Extended_Data_Fig_9c,Extended Data Fig. 9c,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,tissueagent,1,0.4341,0.5,0.128,1
 s41587-023-01697-9,Extended_Data_Fig_9c,Extended Data Fig. 9c,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,spatialagent,1,0.4105,0.4688,0.1365,1
 s41587-023-01697-9,Extended_Data_Fig_9c,Extended Data Fig. 9c,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,biomni,1,0.4526,0.5625,0.1585,1
-s41587-023-01697-9,Fig_2e,Fig. 2e,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,tissueagent,1,0.5291,0.5938,0.189,1
-s41587-023-01697-9,Fig_2e,Fig. 2e,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,spatialagent,1,0.4395,0.4688,0.166,1
-s41587-023-01697-9,Fig_2e,Fig. 2e,High-resolution alignment of single-cell and spatial transcriptomes with CytoSPACE,biomni,1,0.4267,0.5625,0.171,1
 s41467-022-28020-5,Fig_5h,Fig. 5h,Advances in mixed cell deconvolution enable quantification of cell types in spatial transcriptomic data,tissueagent,1,0.2332,0.7188,0.1871,1
 s41467-022-28020-5,Fig_5h,Fig. 5h,Advances in mixed cell deconvolution enable quantification of cell types in spatial transcriptomic data,spatialagent,1,0.2364,0.5312,0.111,1
 s41467-022-28020-5,Fig_5h,Fig. 5h,Advances in mixed cell deconvolution enable quantification of cell types in spatial transcriptomic data,biomni,1,0.2319,0.5625,0.1664,1

@@ -16,7 +16,8 @@ and the build shows that image and recomputes its SSIM / pHash / ORB (scripts/pa
 corrections to the keyword-based technology and auxiliary-data labels live in scripts/label_corrections.py.
 
 Only panels on which all three methods were run are exported, so every method is shown on the same
-panels. Panels that only some methods attempted are skipped (the count is printed).
+panels. Panels that only some methods attempted are skipped (the count is printed). The panels in
+``NOT_IN_PAPER`` are skipped too, so the page shows the same 77 panels as the TissueAgent paper.
 
 Usage (from the repo root):
 
@@ -46,6 +47,15 @@ THUMB_EDGE = 560
 FULL_QUALITY = 84
 THUMB_QUALITY = 80
 METRICS_REPORT = Path("reports/figure_reproduce_20260904/metrics.json")
+
+# Run by all three methods but not part of the 77-panel benchmark reported in the TissueAgent paper
+# (52 main-figure + 25 Extended Data panels from 16 papers, Tables S2-S3). The paper counts one
+# CytoSPACE panel and six MERFISH motor-cortex panels; its task-type and data-source counts single out
+# these two.
+NOT_IN_PAPER = {
+    ("s41587-023-01697-9", "Fig_2e"),
+    ("s41586-021-03705-x", "Fig_3e"),
+}
 
 
 def _load_rgb(path: Path) -> Image.Image:
@@ -207,8 +217,12 @@ def build(source: Path, out: Path) -> dict:
     label_changes: list[dict] = []
     papers: dict[str, dict] = {}
     excluded: list[dict] = []
+    left_out_of_paper = 0
     for record in snapshot.records:
         key = f"{record.article_id}::{record.panel_id}"
+        if (record.article_id, record.panel_id) in NOT_IN_PAPER:
+            left_out_of_paper += 1
+            continue
         if not all(_was_run(record.agent_run(agent)) for agent in AGENTS):
             excluded.append(
                 {
@@ -282,7 +296,8 @@ def build(source: Path, out: Path) -> dict:
     if matched_count != metrics["paired_n"]:
         print(
             f"note: matched set has {matched_count} panels here but metrics.json lists "
-            f"{metrics['paired_n']}; using the {matched_count} shown",
+            f"{metrics['paired_n']} (before the {left_out_of_paper} panel(s) not in the paper were "
+            f"left out); using the {matched_count} shown",
             file=sys.stderr,
         )
     data = {
@@ -305,7 +320,8 @@ def build(source: Path, out: Path) -> dict:
     print(
         f"{len(label_changes)} label correction(s) applied; "
         f"{len(panels)} panels from {len(papers)} papers, {matched_count} matched, "
-        f"{len(excluded)} left out (not run by every method); {bytes_written / 1e6:.1f} MB of images, "
+        f"{len(excluded)} left out (not run by every method), {left_out_of_paper} left out (not in the "
+        f"paper); {bytes_written / 1e6:.1f} MB of images, "
         f"data.json {(out / 'data.json').stat().st_size / 1e3:.0f} kB"
     )
     return data
